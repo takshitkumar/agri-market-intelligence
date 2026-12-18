@@ -1,0 +1,1 @@
+export type Market={market_id:string;name:string;district:string;crop:string;price:number;demand:string;transport_cost:number;commission_rate:number;handling_cost:number;distance:number;eta:string;updated_at:string;expected_price?:number;net_per_quintal?:number;net_profit?:number;confidence?:number;revenue?:number;commission?:number;transport?:number;handling?:number};
