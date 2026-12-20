@@ -1,7 +1,7 @@
 # AGRI MARKET INTELLIGENCE
 ### Fairer Prices. Smarter Routes. Stronger Punjab.
 
-**INNOVATORS** — Takshit Kumar
+Takshit Kumar
 
 A hackathon-ready Agritech prototype that answers one question: **Where should I sell today to keep the most money?**
 
@@ -109,19 +109,6 @@ Prototype admin label: **admin / agri2026**. This is a presentation-only credent
   "location":"ludhiana"
 }
 ```
-
-## Hackathon demo flow
-1. Open Home.
-2. Click **Find Best Market**.
-3. Choose **Paddy**.
-4. Enter **100 quintals**.
-5. Select **Ludhiana**.
-6. Click **Find Best Market**.
-7. Show the ranked recommendation and explain why net profit beats headline price.
-8. Open Markets and Market Details.
-9. Show 7-day sample price trend.
-10. Open Forecast and show rising direction.
-11. Open Admin and update a sample price.
 
 ## Data transparency
 Every market screen should be understood as prototype data. The included values are realistic-looking sample values and **are not live official mandi prices**. The footer and market pages explicitly say: **Prototype data • Not live market prices**.
